@@ -558,6 +558,10 @@ img { max-width: 100%; display: block; }
   padding: 0;
   height: 200px;
 }
+.academic-img--poster .img-zoom-wrap {
+  width: 100%;
+  height: 100%;
+}
 .academic-img.academic-img--poster img {
   width: 100%;
   height: 100%;
