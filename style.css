@@ -802,8 +802,8 @@ img { max-width: 100%; display: block; }
   visibility: visible;
 }
 .lightbox-overlay img {
-  max-width: 85%;
-  max-height: 85%;
+  max-width: 95%;
+  max-height: 92%;
   border-radius: 12px;
   box-shadow: 0 20px 60px rgba(0,0,0,0.5);
 }
